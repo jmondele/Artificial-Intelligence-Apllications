@@ -26,8 +26,6 @@
 
 3. [A3 README.md](a3/A3%20README.md "My A3 README.md file")
 
-    -   Course title, your name, assignment requirements
-    -   
     
 4. [P1 README.md](p1/P1%20README.md "My P1 README.md file")
 
