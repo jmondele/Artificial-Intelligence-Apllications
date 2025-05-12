@@ -17,10 +17,14 @@ Four parts
 
 #### README.md file should include the following items:
 
-* Screenshot of AMPPS Installation
-* creenshot of runnig java hello
-* screenshot of running android studio - My first App
-* screenshot of AMPPS Installation
+* Screenshot of Paycheck Calculator application running
+* links to A1.ipynb files;
+   - [Link Text](https://example.com)
+
+   - [Link Text](https://example.com)
+
+   - [Link Text](https://example.com)
+
 * Git commands with descriptions:
 * Bitbucket repo links
     a.  Assigment
@@ -42,18 +46,18 @@ Four parts
 
 #### Assignment Screenshots:
 
-*Screenshot of AMPPS running http://localhost/phpinfo.php*:
+*Screenshot of Paycheck Calculator application running (IDLE):
 
-![AMPP Installation Screenshot](img/amppsc.png)
+![Screenshot of Paycheck Calculator application running (IDLE):](img/1.png)
 
 
-*Screenshot of running java Hello*:
+*Screenshot Paycheck Calculator (Visual Studio Code):
 
-![JDK Installation Screenshot](img/javasch.png)
+![Screenshot Paycheck Calculator (Visual Studio Code):](img/2.png)
 
-*Screenshot of Android Studio - My First App*:
+*Screenshot Paycheck Calculator (Jupyter Notebook):
 
-![Android Studio Installation Screenshot](img/andj.png)
+![Screenshot Paycheck Calculator (Jupyter Notebook):](img/andj.png)
 
 
 #### Tutorial Links:
