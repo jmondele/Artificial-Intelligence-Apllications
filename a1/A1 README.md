@@ -19,11 +19,12 @@ Four parts
 
 * Screenshot of Paycheck Calculator application running
 * links to A1.ipynb files;
-   - [Link Text](https://example.com)
 
-   - [Link Text](https://example.com)
+   - [paycheck_calculartor](a1_paycheck_calculator.ipynb "paycheck_calculartor")
 
-   - [Link Text](https://example.com)
+   - [run_py_files_in_jupyter_lab](run_py_files_in_jupyter_lab.ipynb "run_py_files")S
+
+   - [Magic Commands](magic_command.ipynb "Magic Commands")
 
 * Git commands with descriptions:
 * Bitbucket repo links
@@ -57,11 +58,16 @@ Four parts
 
 *Screenshot Paycheck Calculator (Jupyter Notebook):
 
-![Screenshot Paycheck Calculator (Jupyter Notebook):](img/andj.png)
+![Screenshot Paycheck Calculator (Jupyter Notebook):](img/3.png)
+
+*Create Jupyter Notebook: run_py_files_in_jupyter_lab.ipynb:
+
+![Create Jupyter Notebook: run_py_files_in_jupyter_lab.ipynb):](img/4.png.png)
+
+*Create Jupyter Notebook: magic_commands.ipynb
+
+![Create Jupyter Notebook: magic_commands.ipynb):](img/5.png)
 
 
-#### Tutorial Links:
 
-*Bitbucket Tutorial - Station Locations:*
-[A1 Bitbucket Station Locations Tutorial Link](https://bitbucket.org/jdm19p1/lis4381/src/main/ "Bitbucket Station Locations")
 
