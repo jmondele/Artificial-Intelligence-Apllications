@@ -17,17 +17,17 @@ Four parts
 
 #### README.md file should include the following items:
 
-* Screenshot of Paycheck Calculator application running
-* links to A1.ipynb files;
+1. Screenshot of Paycheck Calculator application running
+2. links to A1.ipynb files;
 
    - [paycheck_calculartor](a1_paycheck_calculator.ipynb "paycheck_calculartor")
 
-   - [run_py_files_in_jupyter_lab](run_py_files_in_jupyter_lab.ipynb "run_py_files")S
+   - [run_py_files_in_jupyter_lab](run_py_files_in_jupyter_lab.ipynb "run_py_files")
 
    - [Magic Commands](magic_command.ipynb "Magic Commands")
 
-* Git commands with descriptions:
-* Bitbucket repo links
+3. Git commands with descriptions:
+4. Bitbucket repo links
     a.  Assigment
     b.  Tutorials 
 	 
