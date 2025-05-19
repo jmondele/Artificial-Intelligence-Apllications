@@ -19,13 +19,6 @@ Four parts
 
 1. Screenshot of Paycheck Calculator application running
 2. links to A1.ipynb files;
-
-   - [paycheck_calculartor](a1_paycheck_calculator.ipynb "paycheck_calculartor")
-
-   - [run_py_files_in_jupyter_lab](run_py_files_in_jupyter_lab.ipynb "run_py_files")
-
-   - [Magic Commands](magic_command.ipynb "Magic Commands")
-
 3. Git commands with descriptions:
 4. Bitbucket repo links
     a.  Assigment
@@ -44,6 +37,14 @@ Four parts
 5. git push - Updates the remote repository with local commits.
 6. git pull - Fetches changes from a remote repository and integrates them into the current branch.
 7. git clone - Creates a copy of an existing repository in a new directory.
+
+#### links to A1.ipynb files;
+
+   - [paycheck_calculartor](a1_paycheck_calculator.ipynb "paycheck_calculartor")
+
+   - [run_py_files_in_jupyter_lab](run_py_files_in_jupyter_lab.ipynb "run_py_files")
+
+   - [Magic Commands](magic_command.ipynb "Magic Commands")
 
 #### Assignment Screenshots:
 
