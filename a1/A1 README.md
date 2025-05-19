@@ -62,7 +62,7 @@ Four parts
 
 *Create Jupyter Notebook: run_py_files_in_jupyter_lab.ipynb:
 
-![Create Jupyter Notebook: run_py_files_in_jupyter_lab.ipynb):](img/4.png.png)
+![Create Jupyter Notebook: run_py_files_in_jupyter_lab.ipynb):](img/4.png)
 
 *Create Jupyter Notebook: magic_commands.ipynb
 
