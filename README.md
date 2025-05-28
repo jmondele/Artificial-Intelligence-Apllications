@@ -20,9 +20,9 @@
 
 2. [A2 README.md](a2/A2%20README.md "My A2 README.md file")
 
-    -   Course title, your name, assignment requirements
-    -   Screenshot of running application’s unpopulated user interface
-    -   Sreenshot of running application’s populated user interface
+    -   JupyterLab 4.3.4 is my main tool for coding, data analysis, and visualization.
+    -   It supports key libraries like pandas, numpy, matplotlib, and seaborn.
+    -   I use it to write, run, and document Python code in an interactive workspace.
 
 3. [A3 README.md](a3/A3%20README.md "My A3 README.md file")
 
