@@ -1,0 +1,48 @@
+> **NOTE:** This README.md file should be placed at the **root of each of your main directory.**
+
+# LIS4376 - Artificial Intelligence Apllications
+
+## Jose Mon,IT
+
+### LIS4376 Requirements:
+
+*Course Work Links:*
+
+1. [A1 README.md](a1/A1%20README.md "My A1 README.md file")
+
+    -    Install Anaconda Python
+    -    Install Visual Studio Code
+    -    Create A1_paycheck_calculator application
+    -    Create A1_paycheck_calculator Jupyter Notebook
+    -    Provide screenshots of installations
+    -    Create Bitbucket repo
+    -    Provide Git Command Descriptions
+
+2. [A2 README.md](a2/A2%20README.md "My A2 README.md file")
+
+    -   JupyterLab 4.3.4 is my main tool for coding, data analysis, and visualization.
+    -   It supports key libraries like pandas, numpy, matplotlib, and seaborn.
+    -   I use it to write, run, and document Python code in an interactive workspace.
+
+3. [A3 README.md](a3/A3%20README.md "My A3 README.md file")
+
+    
+4. [P1 README.md](p1/P1%20README.md "My P1 README.md file")
+
+    
+
+5. [A4 README.md](a4/A4%20README.md "My A4 README.md file")
+
+    
+
+6. [A5 README.md](a5/A5%20README.md "My A5 README.md file")
+
+    
+
+7.  [P2 README.md](P2/P2%20README.md "My P2 README.md file")
+
+   
+    
+
+
+

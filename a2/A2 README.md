@@ -48,17 +48,38 @@ c.  Create Python program displaying environment packages, my_env_versions.py
 
 ![my_env_versions.py!:](img/2.png)
 
-*Screenshot Paycheck Calculator (Jupyter Notebook):
+*Screenshot (Jupyter Notebook):
 
-![Screenshot Paycheck Calculator (Jupyter Notebook):](img/3.png)
+![Screenshot (Jupyter Notebook):](img/3.png)
 
-*Create Jupyter Notebook: run_py_files_in_jupyter_lab.ipynb:
+*Screenshot (Jupyter Notebook):
 
-![Create Jupyter Notebook: run_py_files_in_jupyter_lab.ipynb):](img/4.png)
+![*Screenshot (Jupyter Notebook):](img/4.png)
 
-*Create Jupyter Notebook: magic_commands.ipynb
+*Screenshot (Jupyter Notebook):
 
-![Create Jupyter Notebook: magic_commands.ipynb):](img/5.png)
+![*Screenshot (Jupyter Notebook):](img/5.png)
+
+*Screenshot (Jupyter Notebook):
+![*Screenshot (Jupyter Notebook):](img/6.png)
+
+#### Skill Sets Screenshots:
+
+
+* Skill Sets 1
+
+![Skill Sets 1:](img/ss1.png)
+
+* Skill Sets 2
+
+![Skill Sets 2:](img/ss2.png)
+
+* Skill Sets 3
+
+![Skill Sets 3:](img/Ss3.png)
+
+
+
 
 
 
