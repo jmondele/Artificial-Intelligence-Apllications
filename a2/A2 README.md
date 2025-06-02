@@ -66,21 +66,18 @@ c.  Create Python program displaying environment packages, my_env_versions.py
 #### Skill Sets Screenshots:
 
 
-* Skill Sets 1
-
-![Skill Sets 1:](img/ss1.png)
-
-* Skill Sets 2
-
-![Skill Sets 2:](img/ss2.png)
-
-* Skill Sets 3
-
-![Skill Sets 3:](img/Ss3.png)
-
-
-
-
+<table>
+  <tr>
+    <th>Skill Sets 1</th>
+    <th>Skill Sets 2</th>
+    <th>Skill Sets 3</th>
+  </tr>
+  <tr>
+    <td><img src="img/ss1.png" alt="Alt text" /></td>
+    <td><img src="img/ss2.png" alt="Alt text" /></td>
+    <td><img src="img/Ss3.png" alt="Alt text" /></td>
+  </tr>
+  </table>
 
 
 
