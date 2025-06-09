@@ -47,7 +47,7 @@ c.  Create Python program displaying environment packages, my_env_versions.py
 
 *my_env_versions.py!
 
-![my_env_versions.py!:](img/Screenshot%202025-06-09%20151308.png.png)
+![my_env_versions.py!:](img/Screenshot%202025-06-09%20151308.png)
 
 *Screenshot (Jupyter Notebook):
 
