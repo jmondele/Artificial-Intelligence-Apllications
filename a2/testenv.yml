@@ -1,0 +1,16 @@
+name: test
+channels:
+  - defaults
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+  - https://repo.anaconda.com/pkgs/msys2
+dependencies:
+  - python==3.9.23
+  - jupyterlab
+  - jupyter
+  - matplotlib
+  - numpy
+  - pandas
+  - notebook
+  - scikit-learn=1.6.1
+prefix: C:\Users\jmond\anaconda3\envs\test

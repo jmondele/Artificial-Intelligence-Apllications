@@ -37,6 +37,7 @@ c.  Create Python program displaying environment packages, my_env_versions.py
 
    - [conda-cheatsheet](conda-cheatsheet.pdf "conda-cheatsheet")
 
+- [test.yml](/environment.yml "yml enviroment")
 #### Assignment Screenshots:
 
 *Python Environment List
