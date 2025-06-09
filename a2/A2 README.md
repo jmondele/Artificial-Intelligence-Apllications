@@ -37,7 +37,7 @@ c.  Create Python program displaying environment packages, my_env_versions.py
 
    - [conda-cheatsheet](conda-cheatsheet.pdf "conda-cheatsheet")
 
-- [test.yml](/environment.yml "yml enviroment")
+- [test.yml](environment.yml "yml enviroment")
 #### Assignment Screenshots:
 
 *Python Environment List
@@ -47,7 +47,7 @@ c.  Create Python program displaying environment packages, my_env_versions.py
 
 *my_env_versions.py!
 
-![my_env_versions.py!:](img/2.png)
+![my_env_versions.py!:](img/Screenshot%202025-06-09%20151308.png.png)
 
 *Screenshot (Jupyter Notebook):
 
