@@ -52,7 +52,7 @@
   <tr>
     <td><img src="img/ss4.png" alt="Alt text" /></td>
     <td><img src="img/ss5.gif" alt="Alt text" /></td>
-    <td><img src="img/Ss6.png" alt="Alt text" /></td>
+    <td><img src="img/ss6.png" alt="Alt text" /></td>
   </tr>
   </table>
 
