@@ -26,9 +26,9 @@
 
 3. [A3 README.md](a3/A3%20README.md "My A3 README.md file")
 
--  Assignment requirements, as per A1.
-- Jupyter Notebook screenshots as per A1.
--  Upload A3 .ipynb file and create link in README.md
+    -  Assignment requirements, as per A1.
+    - Jupyter Notebook screenshots as per A1.
+    -  Upload A3 .ipynb file and create link in README.md
     
 4. [P1 README.md](p1/P1%20README.md "My P1 README.md file")
 
