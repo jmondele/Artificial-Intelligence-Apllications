@@ -43,6 +43,11 @@
 
 5. [A4 README.md](a4/A4%20README.md "My A4 README.md file")
 
+    - Reading and cleaning `.csv` data
+    - Performing correlation analysis
+    - Creating a scatterplot and regression line
+    - Building and interpreting a linear regression model
+
     
 
 6. [A5 README.md](a5/A5%20README.md "My A5 README.md file")
