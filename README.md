@@ -32,6 +32,13 @@
     
 4. [P1 README.md](p1/P1%20README.md "My P1 README.md file")
 
+    - Preprocessed and cleaned text data, including stop word removal and normalization
+
+    - Built and trained a classification model using scikit-learn
+
+    - Evaluated model accuracy with a confusion matrix and visual metrics
+
+    - Used Python libraries like pandas, seaborn, and matplotlib for analysis and visualization
     
 
 5. [A4 README.md](a4/A4%20README.md "My A4 README.md file")

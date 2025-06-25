@@ -7,7 +7,7 @@
 
 ## JOSE MON
 
-### Assignment 2 Requirements:
+### Assignment 4 Requirements:
 
 1. Backward-engineer (using Python) the following helper video
 
@@ -18,11 +18,10 @@
 2. Jupyter Notebook screenshots as per A1.
 3. Upload A3 .ipynb file and create link in README.md
 
-#### links to A2.ipynb files;
+#### links to A4.ipynb files;
 
-   - [A3 Notebook](a3.ipynb "A3 Notebook")
+   - [A4 Notebook](A4.ipynb "A3 Notebook")
 
-   - [test.yml](environment.yml "yml enviroment")
 #### Assignment Screenshots:
 
 *Screenshot (Jupyter Notebook):
@@ -45,14 +44,14 @@
 
 <table>
   <tr>
-    <th>Skill Sets 4</th>
-    <th>Skill Sets 5</th>
-    <th>Skill Sets 6</th>
+    <th>Skill Sets 10</th>
+    <th>Skill Sets 11</th>
+    <th>Skill Sets 12</th>
   </tr>
   <tr>
-    <td><img src="img/ss4.png" alt="Alt text" /></td>
-    <td><img src="img/ss5.gif" alt="Alt text" /></td>
-    <td><img src="img/ss6.png" alt="Alt text" /></td>
+    <td><img src="img/ss10.png" alt="Alt text" /></td>
+    <td><img src="img/ss11.png" alt="Alt text" /></td>
+    <td><img src="img/ss12.png" alt="Alt text" /></td>
   </tr>
   </table>
 
