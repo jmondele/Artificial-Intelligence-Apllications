@@ -20,7 +20,10 @@
 
 #### links to A5.ipynb files;
 
-   - [A4 Notebook](A5.ipynb "A5 Notebook")
+   - [A5 Notebook](A5.ipynb "A5 Notebook")
+   - [SS13](../Skill_Sets/ss13%20-%20Algorithms/algorithms.ipynb "SS13")
+   - [SS14](../Skill_Sets/ss14%20-%20Python%20Image%20Processing/processing.ipynb "SS14")
+   - [SS15](../Skill_Sets/ss15%20-%20Python%20Image%20Processing2/processing2.ipynb "SS15")
 
 #### Assignment Screenshots:
 
