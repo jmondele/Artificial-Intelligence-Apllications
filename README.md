@@ -52,7 +52,11 @@
 
 6. [A5 README.md](a5/A5%20README.md "My A5 README.md file")
 
-    
+    - Compare similarities and differences among AI, Machine Learning, and Deep Learning.
+    - Identify and visualize correlations using Seaborn.
+    - Build and evaluate a multiple linear regression model.
+    - Make predictions and plot regression lines and residuals.
+
 
 7.  [P2 README.md](P2/P2%20README.md "My P2 README.md file")
 
