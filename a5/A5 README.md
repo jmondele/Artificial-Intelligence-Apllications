@@ -26,7 +26,7 @@
 
 *Screenshot (Jupyter Notebook):
 
-![Screenshot (Jupyter Notebook):](img/1.png)
+![Screenshot (Jupyter Notebook):](img/11.png)
 
 *Screenshot (Jupyter Notebook):
 
