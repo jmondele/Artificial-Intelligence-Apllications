@@ -59,12 +59,13 @@
 
 
 7.  [P2 README.md](p2/P2%20README.md "My P2 README.md file")
-   - Create a payroll calculator using Python functions.
-   - Demonstrate understanding of function definitions and calls.
-   - Collect user input using `float()` for numeric accuracy.
-   - Implement control logic for base, overtime, and holiday pay.
-   - Format and display output with currency formatting.
-   - Include a Jupyter Notebook that documents, explains, and executes the code.
+
+    - Create a payroll calculator using Python functions.
+    - Demonstrate understanding of function definitions and calls.
+    - Collect user input using `float()` for numeric accuracy.
+    - Implement control logic for base, overtime, and holiday pay.
+    - Format and display output with currency formatting.
+    - Include a Jupyter Notebook that documents, explains, and executes the code.
    
     
 
